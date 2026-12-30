@@ -2,7 +2,7 @@
   "name": "@local/dsh-ebook-reader",
   "version": "0.1.0",
   "private": true,
-  "description": "Read EPUB, TXT and Markdown books inside DSH with a table of contents and a saved reading position.",
+  "description": "Read EPUB/TXT books in a docked DSH sidebar tab, with a local shelf, in-book search, and a web search that collects chapters into a readable text book.",
   "type": "module",
   "exports": {
     ".": "./index.js",
@@ -33,5 +33,23 @@
         "@deepseek-ai/dsh-client-ui-conversation"
       ]
     }
-  }
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "plugin",
+    "ebook",
+    "epub",
+    "reader",
+    "novel"
+  ],
+  "homepage": "https://github.com/finalfantasy224/dsh-ebook-reader#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/finalfantasy224/dsh-ebook-reader.git"
+  },
+  "bugs": {
+    "url": "https://github.com/finalfantasy224/dsh-ebook-reader/issues"
+  },
+  "author": "kang.an"
 }
