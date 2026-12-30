@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Ebook reader",
+    "description": "Reads EPUB, TXT and Markdown books inside DSH. Select the book icon in the session header to open the reader as a right-sidebar tab beside the conversation; add a book, browse its table of contents, change the text size, and resume where you left off. Books are kept in this browser on this machine: nothing is uploaded and no extra model request is made."
+  }
+}

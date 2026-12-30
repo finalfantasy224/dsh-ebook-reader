@@ -1,0 +1,3 @@
+- insert:
+    - id: ebook-reader
+      name: '@local/dsh-ebook-reader'
